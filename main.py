@@ -164,4 +164,13 @@
 #     return result
 # print(power_of(5,3))
 
+# def power_of(num,num_2):
+#     result = 1
+
+#     for _ in range(num_2):
+#         result = result * num
+
+#     return result
+# print(power_of(5,3))
+
 
