@@ -195,3 +195,26 @@
     
 #     return users_database
 # print(manage_users())
+
+
+# def manage_users(input_email, input_password):
+#     users_database = [
+#     {"email": "giorgi.123@gmail.com", "password": "weakpassword"},
+#     {"email": "anna_green@yahoo.com", "password": "SuperSecurePass2026!"},
+#     {"email": "luka.luka@gmail.com", "password": "123"},
+#     {"email": "nino.k@tst.ge", "password": "NinoPassword99"},
+#     {"email": "data_data@gmail.com", "password": "qwertyuiop"},
+#     {"email": "sofio_s@hotmail.com", "password": "SofioSecure!"}
+# ]
+    
+#     for user in users_database:
+#         if user["email"] == input_email and user["password"] == input_password:
+#             return "ავტორიზაცია წარმატებულია!"
+#         elif user["email"] == input_email and user["password"] != input_password:
+#             return "პაროლი არასწორია!"
+
+    
+#     return "მომხმარებელი ბაზაში ვერ მოიძებნა"
+    
+#     return users_database
+# print(manage_users())
